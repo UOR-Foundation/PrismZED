@@ -1,4 +1,19 @@
-# Zed
+<picture>
+  <source srcset="assets/readme-banner.webp" type="image/webp">
+  <img src="assets/readme-banner.png" alt="PrismZED: upstream Zed fork, UOR Foundation" width="100%">
+</picture>
+
+# PrismZED
+
+This repository is the UOR Foundation's fork of [zed-industries/zed](https://github.com/zed-industries/zed), a Rust-based code editor. Its presence in the Foundation portfolio does not establish a distinct Prism editor release, an accepted integration, or support from the upstream vendor for this fork.
+
+**Status:** Upstream fork; Foundation-specific product qualification and maintenance scope are not established here. The upstream installation links, CI badge, community and sponsorship information below describe Zed, not a PrismZED release or a fork CI result.
+
+**Start here:** Review the [upstream development instructions](#developing-zed) for your platform, then read the [licensing boundaries](#licensing). The fork contains upstream GPL and Apache license files. This documentation route does not build or install the fork.
+
+**Contents:** [Upstream project](#upstream-zed-readme) · [Installation](#installation) · [Development](#developing-zed) · [Contributing](#contributing) · [Licensing](#licensing) · [Sponsorship](#sponsorship)
+
+## Upstream Zed README
 
 [![Zed](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zed-industries/zed/main/assets/badge/v0.json)](https://zed.dev)
 [![CI](https://github.com/zed-industries/zed/actions/workflows/run_tests.yml/badge.svg)](https://github.com/zed-industries/zed/actions/workflows/run_tests.yml)
