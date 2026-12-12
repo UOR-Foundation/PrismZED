@@ -15,6 +15,13 @@ How can reviewers test this easily? Include setup and steps.
 - [ ] UI changes follow the [checklist](https://zed.dev/docs/development/ui-checklist).
 - [ ] Tests cover the new or changed behavior.
 
+## Foundation fork evidence
+
+- Linked authorized objective and actual base/head:
+- Local versus upstream scope and risk:
+- Applicable checks and actual results:
+- Unavailable checks, authority or release evidence:
+
 Release Notes:
 
 - N/A or Added/Fixed/Improved ...

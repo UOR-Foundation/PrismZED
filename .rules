@@ -1,3 +1,7 @@
+# Foundation fork work
+
+For local PrismZED repository work, read [GOVERNANCE.md](GOVERNANCE.md), [SECURITY.md](SECURITY.md), [ARCHITECTURE_INDEX.md](ARCHITECTURE_INDEX.md) and [VERIFICATION.md](VERIFICATION.md). Preserve the upstream source and the original Zed coding/review rules below. The [Foundation Governance Framework](https://github.com/UOR-Foundation/.github/blob/main/governance/GOVERNANCE.md) governs local custody only; no upstream authorization or product qualification is implied. Use actual applicable checks and authenticated decisions. Optional Qortara Logic integration requires an authorized host and actual capability discovery; the portable policy/Git/PR evidence path remains available. This local routing belongs to the dedicated governance alignment, not an upstream rule change.
+
 # Rust coding guidelines
 
 * Prioritize code correctness and clarity. Speed and efficiency are secondary priorities unless otherwise specified.

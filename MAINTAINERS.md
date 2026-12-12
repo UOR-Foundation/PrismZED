@@ -1,0 +1,3 @@
+# Maintainer and authority evidence
+
+This repository is a Foundation fork of [zed-industries/zed](https://github.com/zed-industries/zed). The [Foundation Governance Framework](https://github.com/UOR-Foundation/.github/blob/main/governance/GOVERNANCE.md) governs local authority. The accountable local owner, accepted maintainer appointments, tier and maintenance scope are NOT_ESTABLISHED by this alignment. GitHub permissions and upstream contribution records are not appointments. Preserve upstream attribution and licensing; no upstream authority is granted. Record authenticated local decisions and scope when available.
